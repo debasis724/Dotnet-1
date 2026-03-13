@@ -1,0 +1,7 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppGenCollection\bin\Debug\ConAppGenCollection.exe.config
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppGenCollection\bin\Debug\ConAppGenCollection.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppGenCollection\bin\Debug\ConAppGenCollection.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppGenCollection\obj\Debug\ConAppGenCollection.csproj.AssemblyReference.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppGenCollection\obj\Debug\ConAppGenCollection.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppGenCollection\obj\Debug\ConAppGenCollection.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppGenCollection\obj\Debug\ConAppGenCollection.pdb

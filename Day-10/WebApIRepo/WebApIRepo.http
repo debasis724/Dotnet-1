@@ -1,0 +1,6 @@
+@WebApIRepo_HostAddress = http://localhost:5010
+
+GET {{WebApIRepo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

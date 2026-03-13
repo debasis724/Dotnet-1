@@ -1,0 +1,6 @@
+@WebApiAzure_HostAddress = http://localhost:5209
+
+GET {{WebApiAzure_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

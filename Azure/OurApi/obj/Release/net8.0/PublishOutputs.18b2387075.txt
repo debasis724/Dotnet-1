@@ -1,0 +1,11 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\OurApi.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\OurApi.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\OurApi.deps.json
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\OurApi.runtimeconfig.json
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\OurApi.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Azure\OurApi\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
