@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\OurProductsApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{780E1601-0CC9-4C9D-86E2-5D7A5223A3B4}|OurProductsApi.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\docker\\ourproductsapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{780E1601-0CC9-4C9D-86E2-5D7A5223A3B4}|OurProductsApi.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{780E1601-0CC9-4C9D-86E2-5D7A5223A3B4}|OurProductsApi.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\docker\\ourproductsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{780E1601-0CC9-4C9D-86E2-5D7A5223A3B4}|OurProductsApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{780E1601-0CC9-4C9D-86E2-5D7A5223A3B4}|OurProductsApi.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\docker\\ourproductsapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{780E1601-0CC9-4C9D-86E2-5D7A5223A3B4}|OurProductsApi.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{780E1601-0CC9-4C9D-86E2-5D7A5223A3B4}|OurProductsApi.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\docker\\ourproductsapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{780E1601-0CC9-4C9D-86E2-5D7A5223A3B4}|OurProductsApi.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\OurProductsApi\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\OurProductsApi\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-03-06T10:48:41.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\OurProductsApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\OurProductsApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-06T10:04:23.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\OurProductsApi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\OurProductsApi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T13:58:06.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\OurProductsApi\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\OurProductsApi\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T13:52:57.198Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

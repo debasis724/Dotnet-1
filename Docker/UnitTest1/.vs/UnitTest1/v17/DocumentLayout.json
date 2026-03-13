@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\UnitTest1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D98EA852-D949-44A7-8A08-B8B099849A57}|UnitTest1.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\docker\\unittest1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D98EA852-D949-44A7-8A08-B8B099849A57}|UnitTest1.csproj|solutionrelative:test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D98EA852-D949-44A7-8A08-B8B099849A57}|UnitTest1.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\docker\\unittest1\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D98EA852-D949-44A7-8A08-B8B099849A57}|UnitTest1.csproj|solutionrelative:mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\UnitTest1\\Test1.cs",
+              "RelativeDocumentMoniker": "Test1.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\UnitTest1\\Test1.cs",
+              "RelativeToolTip": "Test1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T09:19:32.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\UnitTest1\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "MSTestSettings.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\UnitTest1\\MSTestSettings.cs",
+              "RelativeToolTip": "MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T09:18:55.609Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\MockExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B0F60DD-E2EA-4F64-A693-58031FD44168}|MockExample.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\docker\\mockexample\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B0F60DD-E2EA-4F64-A693-58031FD44168}|MockExample.csproj|solutionrelative:unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FE31160-1E53-4292-833C-292140BBB12A}|..\\EmpManagement\\EmpManagement.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\docker\\empmanagement\\processemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FE31160-1E53-4292-833C-292140BBB12A}|..\\EmpManagement\\EmpManagement.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\docker\\empmanagement\\checkemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FE31160-1E53-4292-833C-292140BBB12A}|..\\EmpManagement\\EmpManagement.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\docker\\empmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProcessEmp.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\EmpManagement\\ProcessEmp.cs",
+              "RelativeDocumentMoniker": "..\\EmpManagement\\ProcessEmp.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\EmpManagement\\ProcessEmp.cs",
+              "RelativeToolTip": "..\\EmpManagement\\ProcessEmp.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:55:19.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckEmp.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\EmpManagement\\CheckEmp.cs",
+              "RelativeDocumentMoniker": "..\\EmpManagement\\CheckEmp.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\EmpManagement\\CheckEmp.cs",
+              "RelativeToolTip": "..\\EmpManagement\\CheckEmp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:55:04.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\EmpManagement\\Program.cs",
+              "RelativeDocumentMoniker": "..\\EmpManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\EmpManagement\\Program.cs",
+              "RelativeToolTip": "..\\EmpManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:53:36.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\MockExample\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTest1.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Docker\\MockExample\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTest1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA2wBUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:52:48.959Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

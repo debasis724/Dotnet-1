@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-11\\apiefrepoex\\repos\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|solutionrelative:repos\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-11\\apiefrepoex\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|solutionrelative:controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-11\\apiefrepoex\\repos\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|solutionrelative:repos\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-11\\apiefrepoex\\data\\customerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|solutionrelative:data\\customerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-11\\apiefrepoex\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-11\\apiefrepoex\\models\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|solutionrelative:models\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-11\\apiefrepoex\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-11\\apiefrepoex\\migrations\\20250224090748_customersmig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|solutionrelative:migrations\\20250224090748_customersmig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-11\\apiefrepoex\\migrations\\20250224100729_customersmig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F5DE95-19D6-4EA5-95C4-8B602CE0CB29}|ApiEfRepoEx.csproj|solutionrelative:migrations\\20250224100729_customersmig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Repos\\CustomerRepo.cs",
+              "RelativeDocumentMoniker": "Repos\\CustomerRepo.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Repos\\CustomerRepo.cs",
+              "RelativeToolTip": "Repos\\CustomerRepo.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T09:29:07.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Repos\\ICustomerRepo.cs",
+              "RelativeDocumentMoniker": "Repos\\ICustomerRepo.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Repos\\ICustomerRepo.cs",
+              "RelativeToolTip": "Repos\\ICustomerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T09:25:15.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAMwA8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T09:04:31.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-24T09:03:33.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Data\\CustomerDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\CustomerDbContext.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Data\\CustomerDbContext.cs",
+              "RelativeToolTip": "Data\\CustomerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T08:58:09.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T09:53:57.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250224090748_customersMig.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Migrations\\20250224090748_customersMig.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250224090748_customersMig.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Migrations\\20250224090748_customersMig.cs",
+              "RelativeToolTip": "Migrations\\20250224090748_customersMig.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T09:07:49.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250224100729_customersMig1.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Migrations\\20250224100729_customersMig1.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250224100729_customersMig1.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Migrations\\20250224100729_customersMig1.cs",
+              "RelativeToolTip": "Migrations\\20250224100729_customersMig1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T10:07:29.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customers.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Models\\Customers.cs",
+              "RelativeDocumentMoniker": "Models\\Customers.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-11\\ApiEfRepoEx\\Models\\Customers.cs",
+              "RelativeToolTip": "Models\\Customers.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T08:54:32.323Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

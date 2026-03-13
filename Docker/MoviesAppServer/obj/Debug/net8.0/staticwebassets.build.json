@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "yS5MhD9a3Xb06zUbYRZCIOZTJD34D6u3MZRds0/jQLk=",
+  "Source": "MoviesAppServer",
+  "BasePath": "_content/MoviesAppServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

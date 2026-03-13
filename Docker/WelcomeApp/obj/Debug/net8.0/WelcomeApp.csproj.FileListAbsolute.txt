@@ -1,0 +1,14 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\bin\Debug\net8.0\WelcomeApp.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\bin\Debug\net8.0\WelcomeApp.deps.json
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\bin\Debug\net8.0\WelcomeApp.runtimeconfig.json
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\bin\Debug\net8.0\WelcomeApp.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\bin\Debug\net8.0\WelcomeApp.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\obj\Debug\net8.0\WelcomeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\obj\Debug\net8.0\WelcomeApp.AssemblyInfoInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\obj\Debug\net8.0\WelcomeApp.AssemblyInfo.cs
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\obj\Debug\net8.0\WelcomeApp.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\obj\Debug\net8.0\WelcomeApp.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\obj\Debug\net8.0\refint\WelcomeApp.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\obj\Debug\net8.0\WelcomeApp.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\obj\Debug\net8.0\WelcomeApp.genruntimeconfig.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\WelcomeApp\obj\Debug\net8.0\ref\WelcomeApp.dll

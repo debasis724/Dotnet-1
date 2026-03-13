@@ -1,0 +1,6 @@
+@WebApiJwtRoleBasedAccess_HostAddress = http://localhost:5076
+
+GET {{WebApiJwtRoleBasedAccess_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

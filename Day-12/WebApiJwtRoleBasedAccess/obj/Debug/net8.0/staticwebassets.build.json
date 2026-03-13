@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "puHTc4+uoUkj9U4cjF2tedPi7M41dqNLdqTeH1igJUk=",
+  "Source": "WebApiJwtRoleBasedAccess",
+  "BasePath": "_content/WebApiJwtRoleBasedAccess",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

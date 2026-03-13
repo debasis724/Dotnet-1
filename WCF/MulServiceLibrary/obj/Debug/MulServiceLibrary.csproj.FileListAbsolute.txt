@@ -1,0 +1,7 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceLibrary\bin\Debug\MulServiceLibrary.dll.config
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceLibrary\bin\Debug\MulServiceLibrary.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceLibrary\bin\Debug\MulServiceLibrary.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceLibrary\obj\Debug\MulServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceLibrary\obj\Debug\MulServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceLibrary\obj\Debug\MulServiceLibrary.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceLibrary\obj\Debug\MulServiceLibrary.pdb

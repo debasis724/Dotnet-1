@@ -1,0 +1,11 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\bin\MulServiceHost.dll.config
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\bin\MulServiceHost.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\bin\MulServiceHost.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\obj\Debug\MulServiceHost.csproj.AssemblyReference.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\obj\Debug\MulServiceHost.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\obj\Debug\MulServiceHost.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\obj\Debug\MulServiceHost.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\bin\MulServiceLibrary.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\bin\MulServiceLibrary.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\bin\MulServiceLibrary.dll.config
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\WCF\MulServiceHost\obj\Debug\MulServi.DE957958.Up2Date

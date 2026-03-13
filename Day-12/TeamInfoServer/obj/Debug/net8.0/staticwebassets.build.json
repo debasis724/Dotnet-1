@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "B51ZobrXnWBxRWTw7kUi3Nyx7xXnq2ZMDpSlz2Q2NB8=",
+  "Source": "TeamInfoServer",
+  "BasePath": "_content/TeamInfoServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

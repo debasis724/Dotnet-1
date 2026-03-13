@@ -1,0 +1,11 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\bin\Debug\net8.0\AuthLibrary.deps.json
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\bin\Debug\net8.0\AuthLibrary.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\bin\Debug\net8.0\AuthLibrary.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\obj\Debug\net8.0\AuthLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\obj\Debug\net8.0\AuthLibrary.AssemblyInfoInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\obj\Debug\net8.0\AuthLibrary.AssemblyInfo.cs
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\obj\Debug\net8.0\AuthLibrary.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\obj\Debug\net8.0\AuthLibrary.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\obj\Debug\net8.0\refint\AuthLibrary.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\obj\Debug\net8.0\AuthLibrary.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\AuthLibrary\obj\Debug\net8.0\ref\AuthLibrary.dll

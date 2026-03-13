@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WelcomeApp": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

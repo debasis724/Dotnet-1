@@ -1,0 +1,14 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\bin\Debug\net8.0\ConAppCustomer.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\bin\Debug\net8.0\ConAppCustomer.deps.json
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\bin\Debug\net8.0\ConAppCustomer.runtimeconfig.json
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\bin\Debug\net8.0\ConAppCustomer.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\bin\Debug\net8.0\ConAppCustomer.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\obj\Debug\net8.0\ConAppCustomer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\obj\Debug\net8.0\ConAppCustomer.AssemblyInfoInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\obj\Debug\net8.0\ConAppCustomer.AssemblyInfo.cs
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\obj\Debug\net8.0\ConAppCustomer.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\obj\Debug\net8.0\ConAppCustomer.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\obj\Debug\net8.0\refint\ConAppCustomer.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\obj\Debug\net8.0\ConAppCustomer.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\obj\Debug\net8.0\ConAppCustomer.genruntimeconfig.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Docker\ConAppCustomer\obj\Debug\net8.0\ref\ConAppCustomer.dll

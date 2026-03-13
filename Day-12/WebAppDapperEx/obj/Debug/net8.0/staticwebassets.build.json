@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "NF3sLmC5ONCpNP0TN3FJ6RMZThjIUIwrTnAdf+dVfnQ=",
+  "Source": "WebAppDapperEx",
+  "BasePath": "_content/WebAppDapperEx",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
