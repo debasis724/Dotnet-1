@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "mylQSagiJHjbXQ26j14xtDpRsga5XejjeBgo4fdpXF0=",
+  "Source": "WebApiAzure",
+  "BasePath": "_content/WebApiAzure",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

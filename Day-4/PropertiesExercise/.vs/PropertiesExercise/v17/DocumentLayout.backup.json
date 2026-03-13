@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-4\\PropertiesExercise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4BDA36D0-1373-42F5-960A-93711D0703CC}|PropertiesExercise.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-4\\propertiesexercise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BDA36D0-1373-42F5-960A-93711D0703CC}|PropertiesExercise.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BDA36D0-1373-42F5-960A-93711D0703CC}|PropertiesExercise.csproj|c:\\users\\pradhan.debasis\\onedrive - ascendion\\desktop\\ascendion-b2\\day-4\\propertiesexercise\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BDA36D0-1373-42F5-960A-93711D0703CC}|PropertiesExercise.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-4\\PropertiesExercise\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-4\\PropertiesExercise\\Employee.cs*",
+              "RelativeToolTip": "Employee.cs*",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwDEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T10:19:09.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-4\\PropertiesExercise\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\pradhan.debasis\\OneDrive - ascendion\\Desktop\\Ascendion-B2\\Day-4\\PropertiesExercise\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T10:18:55.414Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

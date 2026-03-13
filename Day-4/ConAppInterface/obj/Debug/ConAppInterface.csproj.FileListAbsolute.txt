@@ -1,0 +1,7 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-4\ConAppInterface\bin\Debug\ConAppInterface.exe.config
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-4\ConAppInterface\bin\Debug\ConAppInterface.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-4\ConAppInterface\bin\Debug\ConAppInterface.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-4\ConAppInterface\obj\Debug\ConAppInterface.csproj.AssemblyReference.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-4\ConAppInterface\obj\Debug\ConAppInterface.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-4\ConAppInterface\obj\Debug\ConAppInterface.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-4\ConAppInterface\obj\Debug\ConAppInterface.pdb

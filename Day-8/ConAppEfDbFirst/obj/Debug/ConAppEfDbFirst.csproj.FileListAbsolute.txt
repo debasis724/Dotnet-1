@@ -1,0 +1,12 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\bin\Debug\ConAppEfDbFirst.exe.config
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\bin\Debug\ConAppEfDbFirst.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\bin\Debug\ConAppEfDbFirst.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\bin\Debug\EntityFramework.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\bin\Debug\EntityFramework.xml
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\obj\Debug\ConAppEfDbFirst.csproj.AssemblyReference.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\obj\Debug\ConAppEfDbFirst.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\obj\Debug\ConAppEf.589C54A4.Up2Date
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\obj\Debug\ConAppEfDbFirst.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-8\ConAppEfDbFirst\obj\Debug\ConAppEfDbFirst.pdb

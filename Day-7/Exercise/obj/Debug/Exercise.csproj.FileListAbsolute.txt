@@ -1,0 +1,7 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\Exercise\bin\Debug\Exercise.exe.config
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\Exercise\bin\Debug\Exercise.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\Exercise\bin\Debug\Exercise.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\Exercise\obj\Debug\Exercise.csproj.AssemblyReference.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\Exercise\obj\Debug\Exercise.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\Exercise\obj\Debug\Exercise.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\Exercise\obj\Debug\Exercise.pdb

@@ -1,0 +1,7 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppLinqEx2\bin\Debug\ConAppLinqEx2.exe.config
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppLinqEx2\bin\Debug\ConAppLinqEx2.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppLinqEx2\bin\Debug\ConAppLinqEx2.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppLinqEx2\obj\Debug\ConAppLinqEx2.csproj.AssemblyReference.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppLinqEx2\obj\Debug\ConAppLinqEx2.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppLinqEx2\obj\Debug\ConAppLinqEx2.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppLinqEx2\obj\Debug\ConAppLinqEx2.pdb

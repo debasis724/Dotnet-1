@@ -1,0 +1,7 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppAnonymousMethod\bin\Debug\ConAppAnonymousMethod.exe.config
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppAnonymousMethod\bin\Debug\ConAppAnonymousMethod.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppAnonymousMethod\bin\Debug\ConAppAnonymousMethod.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppAnonymousMethod\obj\Debug\ConAppAnonymousMethod.csproj.AssemblyReference.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppAnonymousMethod\obj\Debug\ConAppAnonymousMethod.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppAnonymousMethod\obj\Debug\ConAppAnonymousMethod.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-7\ConAppAnonymousMethod\obj\Debug\ConAppAnonymousMethod.pdb

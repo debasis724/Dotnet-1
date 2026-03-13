@@ -1,0 +1,7 @@
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppInterfaceBankingSystem\bin\Debug\ConAppInterfaceBankingSystem.exe.config
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppInterfaceBankingSystem\bin\Debug\ConAppInterfaceBankingSystem.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppInterfaceBankingSystem\bin\Debug\ConAppInterfaceBankingSystem.pdb
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppInterfaceBankingSystem\obj\Debug\ConAppInterfaceBankingSystem.csproj.AssemblyReference.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppInterfaceBankingSystem\obj\Debug\ConAppInterfaceBankingSystem.csproj.CoreCompileInputs.cache
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppInterfaceBankingSystem\obj\Debug\ConAppInterfaceBankingSystem.exe
+C:\Users\pradhan.debasis\OneDrive - ascendion\Desktop\Ascendion-B2\Day-6\ConAppInterfaceBankingSystem\obj\Debug\ConAppInterfaceBankingSystem.pdb

@@ -1,0 +1,6 @@
+@WebApiCourse_HostAddress = http://localhost:5178
+
+GET {{WebApiCourse_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

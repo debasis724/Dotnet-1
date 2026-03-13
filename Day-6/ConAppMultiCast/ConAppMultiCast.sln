@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConAppMultiCast", "ConAppMultiCast.csproj", "{EA639312-FA4E-4D09-8554-0B9EF84ADA69}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA639312-FA4E-4D09-8554-0B9EF84ADA69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA639312-FA4E-4D09-8554-0B9EF84ADA69}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA639312-FA4E-4D09-8554-0B9EF84ADA69}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA639312-FA4E-4D09-8554-0B9EF84ADA69}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1EEA88CD-5CAC-4772-B9A8-1E94811F2AB0}
+	EndGlobalSection
+EndGlobal
